@@ -1,10 +1,11 @@
+import { NavLink } from "react-router-dom";
+
 import {
   LayoutDashboard,
   Users,
   GraduationCap,
   BookOpen,
   ClipboardCheck,
-  CalendarDays,
   UserCog,
   FileText,
   Settings,
@@ -16,20 +17,20 @@ const navigation = [
   {
     title: "MAIN MENU",
     items: [
-      { name: "Dashboard", icon: LayoutDashboard },
-      { name: "Learners", icon: Users },
-      { name: "Classes", icon: GraduationCap },
-      { name: "Academics", icon: BookOpen },
-      { name: "Attendance", icon: ClipboardCheck },
+      { name: "Dashboard", icon: LayoutDashboard, path: "/" },
+      { name: "Learners", icon: Users, path: "/learners" },
+      { name: "Classes", icon: GraduationCap, path: "/classes" },
+      { name: "Academics", icon: BookOpen, path: "/academics" },
+      { name: "Attendance", icon: ClipboardCheck, path: "/attendance" },
     ],
   },
   {
     title: "MANAGEMENT",
     items: [
-      { name: "Teachers", icon: UserCog },
-      { name: "Staff", icon: Users },
-      { name: "Discipline", icon: ShieldCheck },
-      { name: "Reports", icon: FileText },
+      { name: "Teachers", icon: UserCog, path: "/teachers" },
+      { name: "Staff", icon: Users, path: "/staff" },
+      { name: "Discipline", icon: ShieldCheck, path: "/discipline" },
+      { name: "Reports", icon: FileText, path: "/reports" },
     ],
   },
 ];
@@ -50,10 +51,12 @@ function Sidebar() {
 
       <div className="school-selector">
         <div className="school-avatar">S</div>
+
         <div className="school-info">
           <strong>Bright Future School</strong>
           <span>Primary Section</span>
         </div>
+
         <ChevronDown size={16} />
       </div>
 
@@ -66,17 +69,17 @@ function Sidebar() {
               const Icon = item.icon;
 
               return (
-                <a
-                  href="#"
+                <NavLink
+                  to={item.path}
                   key={item.name}
-                  className={`nav-item ${
-                    item.name === "Dashboard" ? "active" : ""
-                  }`}
-                  onClick={(event) => event.preventDefault()}
+                  end={item.path === "/"}
+                  className={({ isActive }) =>
+                    `nav-item ${isActive ? "active" : ""}`
+                  }
                 >
                   <Icon size={19} strokeWidth={1.8} />
                   <span>{item.name}</span>
-                </a>
+                </NavLink>
               );
             })}
           </div>
@@ -84,17 +87,14 @@ function Sidebar() {
       </nav>
 
       <div className="sidebar-bottom">
-        <a
-          href="#"
-          className="nav-item"
-          onClick={(event) => event.preventDefault()}
-        >
+        <NavLink to="/settings" className="nav-item">
           <Settings size={19} />
           <span>Settings</span>
-        </a>
+        </NavLink>
 
         <div className="admin-profile">
           <div className="admin-avatar">HT</div>
+
           <div>
             <strong>Head Teacher</strong>
             <span>Administrator</span>

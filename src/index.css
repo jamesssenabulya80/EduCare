@@ -809,3 +809,359 @@ button {
     flex-direction: column;
   }
 }
+
+/* ================================
+   LEARNER MANAGEMENT PAGE
+================================ */
+
+.learners-page {
+  width: 100%;
+  padding: 28px;
+  color: #172033;
+}
+
+/* Page heading */
+
+.page-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  margin-bottom: 28px;
+}
+
+.page-heading h1 {
+  font-size: 25px;
+  font-weight: 700;
+  color: #172033;
+  margin-bottom: 7px;
+}
+
+.page-heading p {
+  font-size: 14px;
+  color: #718096;
+}
+
+/* Primary button */
+
+.primary-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  padding: 11px 18px;
+  background: #2563eb;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.primary-btn:hover {
+  background: #1d4ed8;
+}
+
+/* ================================
+   LEARNER SUMMARY CARDS
+================================ */
+
+.learner-stats {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 18px;
+  margin-bottom: 26px;
+}
+
+.learner-stat-card {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 21px;
+  background: #fff;
+  border: 1px solid #e8edf4;
+  border-radius: 12px;
+  min-height: 105px;
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.learner-stat-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 5px 18px rgba(15, 23, 42, 0.06);
+}
+
+.learner-stat-icon {
+  width: 46px;
+  height: 46px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 10px;
+  flex-shrink: 0;
+}
+
+.learner-stat-icon.blue {
+  background: #eff6ff;
+  color: #2563eb;
+}
+
+.learner-stat-icon.green {
+  background: #ecfdf5;
+  color: #059669;
+}
+
+.learner-stat-icon.purple {
+  background: #f5f3ff;
+  color: #7c3aed;
+}
+
+.learner-stat-icon.orange {
+  background: #fff7ed;
+  color: #ea580c;
+}
+
+.learner-stat-card h2 {
+  font-size: 23px;
+  font-weight: 700;
+  color: #172033;
+  margin-bottom: 5px;
+}
+
+.learner-stat-card p {
+  font-size: 13px;
+  color: #718096;
+}
+
+/* ================================
+   LEARNER TABLE CONTAINER
+================================ */
+
+.learner-table-card {
+  background: #fff;
+  border: 1px solid #e8edf4;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.learner-table-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 22px 24px;
+}
+
+.learner-table-header h3 {
+  font-size: 17px;
+  font-weight: 700;
+  color: #172033;
+  margin-bottom: 6px;
+}
+
+.learner-table-header p {
+  font-size: 13px;
+  color: #718096;
+}
+
+/* Search */
+
+.learner-search {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 260px;
+  padding: 10px 13px;
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  color: #94a3b8;
+  transition: border-color 0.2s ease;
+}
+
+.learner-search:focus-within {
+  border-color: #2563eb;
+}
+
+.learner-search input {
+  width: 100%;
+  border: none;
+  outline: none;
+  background: transparent;
+  font-size: 13px;
+  color: #172033;
+}
+
+.learner-search input::placeholder {
+  color: #94a3b8;
+}
+
+/* ================================
+   LEARNER TABLE
+================================ */
+
+.table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.learner-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.learner-table thead {
+  background: #f8fafc;
+}
+
+.learner-table th {
+  padding: 14px 24px;
+  font-size: 12px;
+  font-weight: 600;
+  color: #64748b;
+  text-transform: uppercase;
+  letter-spacing: 0.4px;
+  white-space: nowrap;
+}
+
+.learner-table td {
+  padding: 16px 24px;
+  border-bottom: 1px solid #f1f5f9;
+  font-size: 13px;
+  color: #475569;
+  white-space: nowrap;
+}
+
+.learner-table tbody tr {
+  transition: background 0.2s ease;
+}
+
+.learner-table tbody tr:hover {
+  background: #f8fafc;
+}
+
+.learner-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.learner-name {
+  font-weight: 600;
+  color: #172033 !important;
+}
+
+/* Class badge */
+
+.class-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 5px 10px;
+  background: #eff6ff;
+  color: #2563eb;
+  border-radius: 6px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+/* Status badge */
+
+.status-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 5px 10px;
+  background: #ecfdf5;
+  color: #059669;
+  border-radius: 20px;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+/* Action button */
+
+.action-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  background: transparent;
+  border: none;
+  border-radius: 6px;
+  color: #64748b;
+  cursor: pointer;
+}
+
+.action-btn:hover {
+  background: #eff6ff;
+  color: #2563eb;
+}
+
+/* Empty state */
+
+.empty-state {
+  text-align: center !important;
+  padding: 35px !important;
+  color: #94a3b8 !important;
+}
+
+/* Table footer */
+
+.table-footer {
+  padding: 16px 24px;
+  border-top: 1px solid #f1f5f9;
+  font-size: 12px;
+  color: #64748b;
+}
+
+/* ================================
+   RESPONSIVE DESIGN
+================================ */
+
+@media (max-width: 1100px) {
+  .learner-stats {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 700px) {
+  .learners-page {
+    padding: 18px;
+  }
+
+  .page-heading {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .learner-table-header {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .learner-search {
+    width: 100%;
+  }
+}
+
+@media (max-width: 480px) {
+  .learner-stats {
+    grid-template-columns: 1fr;
+  }
+
+  .page-heading h1 {
+    font-size: 21px;
+  }
+
+  .primary-btn {
+    width: 100%;
+  }
+
+  .learner-table th,
+  .learner-table td {
+    padding: 13px 16px;
+  }
+}
