@@ -1,7 +1,34 @@
-import Dashboard from "./pages/DashBoard";
+import { BrowserRouter, Routes, Route } from "react-router-dom";
+
+import Sidebar from "./components/Sidebar";
+import Topbar from "./components/Topbar";
+
+import Dashboard from "./pages/Dashboard";
+import Learners from "./pages/Learners";
+
+function AppLayout() {
+  return (
+    <div className="app-layout">
+      <Sidebar />
+
+      <main className="main-content">
+        <Topbar />
+
+        <Routes>
+          <Route path="/" element={<Dashboard />} />
+          <Route path="/learners" element={<Learners />} />
+        </Routes>
+      </main>
+    </div>
+  );
+}
 
 function App() {
-  return <Dashboard />;
+  return (
+    <BrowserRouter>
+      <AppLayout />
+    </BrowserRouter>
+  );
 }
 
 export default App;
