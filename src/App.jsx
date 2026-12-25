@@ -5,6 +5,7 @@ import Topbar from "./components/Topbar";
 
 import Dashboard from "./pages/Dashboard";
 import Learners from "./pages/Learners";
+import LearnerProfile from "./pages/LearnersProfile";
 
 function AppLayout() {
   return (
@@ -17,6 +18,7 @@ function AppLayout() {
         <Routes>
           <Route path="/" element={<Dashboard />} />
           <Route path="/learners" element={<Learners />} />
+          <Route path="/learners/:id" element={<LearnerProfile />} />
         </Routes>
       </main>
     </div>

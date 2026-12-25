@@ -1165,3 +1165,175 @@ button {
     padding: 13px 16px;
   }
 }
+
+/* ================================
+   LEARNER PROFILE
+================================ */
+
+.learner-profile-page {
+  width: 100%;
+  padding: 28px;
+  color: #172033;
+}
+
+.profile-heading {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  margin-bottom: 25px;
+}
+
+.profile-heading h1 {
+  font-size: 25px;
+  margin-top: 18px;
+  margin-bottom: 6px;
+}
+
+.profile-heading p {
+  color: #718096;
+  font-size: 14px;
+}
+
+.back-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: transparent;
+  border: none;
+  color: #2563eb;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  padding: 5px 0;
+}
+
+.back-btn:hover {
+  color: #1d4ed8;
+}
+
+/* Profile overview */
+
+.profile-overview {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+  padding: 28px;
+  margin-bottom: 22px;
+  border: 1px solid #e8edf4;
+  border-radius: 12px;
+}
+
+.profile-avatar {
+  width: 85px;
+  height: 85px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: #eff6ff;
+  color: #2563eb;
+}
+
+.profile-identity h2 {
+  font-size: 21px;
+  margin-bottom: 5px;
+}
+
+.profile-identity p {
+  color: #718096;
+  font-size: 13px;
+  margin-bottom: 12px;
+}
+
+/* Information card */
+
+.profile-information {
+  padding: 25px;
+  border: 1px solid #e8edf4;
+  border-radius: 12px;
+}
+
+.profile-section-heading {
+  margin-bottom: 25px;
+}
+
+.profile-section-heading h3 {
+  font-size: 17px;
+  margin-bottom: 6px;
+}
+
+.profile-section-heading p {
+  font-size: 13px;
+  color: #718096;
+}
+
+.profile-details-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 25px;
+}
+
+.profile-detail {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+}
+
+.detail-icon {
+  width: 42px;
+  height: 42px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #f1f5f9;
+  color: #2563eb;
+  border-radius: 9px;
+  flex-shrink: 0;
+}
+
+.profile-detail div:last-child {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.profile-detail span {
+  font-size: 12px;
+  color: #718096;
+}
+
+.profile-detail strong {
+  font-size: 14px;
+  color: #172033;
+}
+
+.profile-not-found {
+  padding: 30px;
+  margin-top: 25px;
+}
+
+.profile-not-found p {
+  margin-top: 8px;
+  color: #718096;
+}
+
+/* Responsive */
+
+@media (max-width: 650px) {
+  .learner-profile-page {
+    padding: 18px;
+  }
+
+  .profile-details-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .profile-overview {
+    padding: 20px;
+  }
+
+  .profile-avatar {
+    width: 65px;
+    height: 65px;
+  }
+}
