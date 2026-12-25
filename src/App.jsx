@@ -6,6 +6,7 @@ import Topbar from "./components/Topbar";
 import Dashboard from "./pages/Dashboard";
 import Learners from "./pages/Learners";
 import LearnerProfile from "./pages/LearnersProfile";
+import Classes from "./pages/Classes";
 
 function AppLayout() {
   return (
@@ -19,6 +20,7 @@ function AppLayout() {
           <Route path="/" element={<Dashboard />} />
           <Route path="/learners" element={<Learners />} />
           <Route path="/learners/:id" element={<LearnerProfile />} />
+          <Route path="/classes" element={<Classes />} />
         </Routes>
       </main>
     </div>
