@@ -39,8 +39,8 @@ button {
 .sidebar {
   width: 255px;
   min-width: 255px;
-  background: #ffffff;
-  border-right: 1px solid #e9edf3;
+  background: #101f3b;
+  border-right: 1px solid #233654;
   padding: 25px 17px;
   display: flex;
   flex-direction: column;
@@ -69,12 +69,12 @@ button {
 .sidebar-brand h2 {
   font-size: 17px;
   font-weight: 700;
-  color: #17243a;
+  color: #ffffff;
 }
 
 .sidebar-brand span {
   font-size: 10px;
-  color: #8993a4;
+  color: #b8c5d8;
   display: block;
   margin-top: 4px;
 }
@@ -84,7 +84,8 @@ button {
   align-items: center;
   gap: 10px;
   padding: 12px 9px;
-  border: 1px solid #e9edf3;
+  border: 1px solid #334561;
+  background: #162846;
   border-radius: 9px;
   margin-bottom: 30px;
 }
@@ -110,19 +111,19 @@ button {
 .admin-profile strong {
   display: block;
   font-size: 11px;
-  color: #253247;
+  color: #f5f7fb;
 }
 
 .school-info span,
 .admin-profile span {
   display: block;
-  color: #929bab;
+  color: #bdc9da;
   font-size: 10px;
   margin-top: 4px;
 }
 
 .school-selector > svg {
-  color: #8993a4;
+  color: #bdc9da;
 }
 
 .nav-section {
@@ -132,7 +133,7 @@ button {
 .nav-heading {
   font-size: 10px;
   font-weight: 700;
-  color: #a0a9b7;
+  color: #9eafc7;
   letter-spacing: 1px;
   margin: 0 0 12px 10px;
 }
@@ -145,20 +146,20 @@ button {
   margin-bottom: 4px;
   border-radius: 8px;
   text-decoration: none;
-  color: #6e7b90;
+  color: #c6d1e1;
   font-size: 12px;
   font-weight: 500;
   transition: 0.2s;
 }
 
 .nav-item:hover {
-  background: #f2f5fc;
-  color: #2459c5;
+  background: #233b5e;
+  color: #ffffff;
 }
 
 .nav-item.active {
-  background: #edf2ff;
-  color: #2459c5;
+  background: #2d5fb8;
+  color: #ffffff;
   font-weight: 600;
 }
 
@@ -170,7 +171,7 @@ button {
   display: flex;
   align-items: center;
   gap: 11px;
-  border-top: 1px solid #edf0f4;
+  border-top: 1px solid #334561;
   padding: 20px 5px 0;
   margin-top: 18px;
 }
