@@ -1,3 +1,5 @@
+import { useNavigate } from "react-router-dom";
+
 import { useState } from "react";
 import {
   Users,
@@ -9,6 +11,8 @@ import {
 } from "lucide-react";
 
 function Learners() {
+  const navigate = useNavigate();
+
   // Temporary learner records
   const [learners, setLearners] = useState([
     {
@@ -152,7 +156,18 @@ function Learners() {
                 <tr key={learner.id}>
                   <td>{learner.id}</td>
 
-                  <td className="learner-name">{learner.name}</td>
+                  <td>
+                    <button
+                      className="learner-name-link"
+                      onClick={() =>
+                        navigate(`/learners/${learner.id}`, {
+                          state: { learner },
+                        })
+                      }
+                    >
+                      {learner.name}
+                    </button>
+                  </td>
 
                   <td>{learner.gender}</td>
 

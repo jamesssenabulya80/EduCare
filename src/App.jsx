@@ -9,10 +9,10 @@ import Learners from "./pages/Learners";
 function AppLayout() {
   return (
     <div className="app-layout">
-      {/* <Sidebar /> */}
+      <Sidebar />
 
       <main className="main-content">
-        {/* <Topbar /> */}
+        <Topbar />
 
         <Routes>
           <Route path="/" element={<Dashboard />} />
