@@ -9,75 +9,12 @@ import {
 
 import { useState } from "react";
 
+import { useNavigate } from "react-router-dom";
+import { classes } from "../data/classData";
+
 function Classes() {
   const [searchTerm, setSearchTerm] = useState("");
-
-  // Temporary class data
-  const classes = [
-    {
-      id: 1,
-      name: "Primary 1",
-      shortName: "P1",
-      learners: 35,
-      teacher: "Sarah Namusoke",
-      gender: { male: 18, female: 17 },
-      stream: "East",
-    },
-    {
-      id: 2,
-      name: "Primary 2",
-      shortName: "P2",
-      learners: 32,
-      teacher: "Peter Okello",
-      gender: { male: 16, female: 16 },
-      stream: "East",
-    },
-    {
-      id: 3,
-      name: "Primary 3",
-      shortName: "P3",
-      learners: 38,
-      teacher: "Grace Nakato",
-      gender: { male: 20, female: 18 },
-      stream: "West",
-    },
-    {
-      id: 4,
-      name: "Primary 4",
-      shortName: "P4",
-      learners: 34,
-      teacher: "James Mugisha",
-      gender: { male: 17, female: 17 },
-      stream: "East",
-    },
-    {
-      id: 5,
-      name: "Primary 5",
-      shortName: "P5",
-      learners: 36,
-      teacher: "David Ssemakula",
-      gender: { male: 19, female: 17 },
-      stream: "West",
-    },
-    {
-      id: 6,
-      name: "Primary 6",
-      shortName: "P6",
-      learners: 37,
-      teacher: "Mary Akello",
-      gender: { male: 18, female: 19 },
-      stream: "East",
-    },
-    {
-      id: 7,
-      name: "Primary 7",
-      shortName: "P7",
-      learners: 36,
-      teacher: "Robert Kato",
-      gender: { male: 18, female: 18 },
-      stream: "West",
-    },
-  ];
+  const navigate = useNavigate();
 
   // Search classes
   const filteredClasses = classes.filter((classItem) =>
@@ -190,7 +127,12 @@ function Classes() {
                       </div>
 
                       <div>
-                        <strong>{classItem.name}</strong>
+                        <button
+                          className="class-name-link"
+                          onClick={() => navigate(`/classes/${classItem.id}`)}
+                        >
+                          {classItem.name}
+                        </button>
                         <span>{classItem.shortName}</span>
                       </div>
                     </div>
@@ -218,7 +160,11 @@ function Classes() {
                   </td>
 
                   <td>
-                    <button className="class-details-btn" title="Class details">
+                    <button
+                      className="class-details-btn"
+                      title="View class details"
+                      onClick={() => navigate(`/classes/${classItem.id}`)}
+                    >
                       <ArrowRight size={18} />
                     </button>
                   </td>
