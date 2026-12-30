@@ -12,6 +12,7 @@ import Academics from "./pages/Academics";
 import Attendance from "./pages/Attendance";
 import Teachers from "./pages/Teachers";
 import Staff from "./pages/Staff";
+import Discipline from "./pages/Discipline";
 
 function AppLayout() {
   return (
@@ -31,6 +32,7 @@ function AppLayout() {
           <Route path="/attendance" element={<Attendance />} />
           <Route path="/teachers" element={<Teachers />} />
           <Route path="/staff" element={<Staff />} />
+          <Route path="/discipline" element={<Discipline />} />
         </Routes>
       </main>
     </div>

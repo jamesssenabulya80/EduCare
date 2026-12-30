@@ -3586,3 +3586,487 @@ button {
     grid-template-columns: 1fr;
   }
 }
+
+/* DISCIPLINE PAGE */
+
+.discipline-page {
+  width: 100%;
+  padding: 28px;
+}
+
+.discipline-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  margin-bottom: 25px;
+}
+
+.discipline-header h1 {
+  font-size: 25px;
+  color: #172033;
+  margin-bottom: 6px;
+}
+
+.discipline-header p {
+  font-size: 13px;
+  color: #7b8495;
+}
+
+.add-incident-btn {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 11px 16px;
+  background: #2458c6;
+  color: white;
+  border: none;
+  border-radius: 7px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.add-incident-btn:hover {
+  background: #1948aa;
+}
+
+.discipline-stats {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+  margin-bottom: 22px;
+}
+
+.discipline-stat-card {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 19px;
+  background: white;
+  border: 1px solid #e8ebf1;
+  border-radius: 10px;
+}
+
+.discipline-stat-icon {
+  width: 43px;
+  height: 43px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 9px;
+}
+
+.discipline-stat-icon.blue {
+  color: #2458c6;
+  background: #edf3ff;
+}
+
+.discipline-stat-icon.orange {
+  color: #d68a20;
+  background: #fff5e5;
+}
+
+.discipline-stat-icon.green {
+  color: #15945b;
+  background: #e8f8ef;
+}
+
+.discipline-stat-icon.purple {
+  color: #8056c7;
+  background: #f2edff;
+}
+
+.discipline-stat-card p {
+  font-size: 12px;
+  color: #7b8495;
+  margin-bottom: 5px;
+}
+
+.discipline-stat-card h2 {
+  font-size: 23px;
+  color: #172033;
+}
+
+.discipline-register {
+  background: white;
+  border: 1px solid #e8ebf1;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.discipline-register-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 18px;
+  padding: 20px;
+}
+
+.discipline-register-header h3 {
+  color: #172033;
+  font-size: 15px;
+  margin-bottom: 5px;
+}
+
+.discipline-register-header p {
+  color: #7b8495;
+  font-size: 12px;
+}
+
+.discipline-controls {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.discipline-search {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 9px 11px;
+  border: 1px solid #dfe3eb;
+  border-radius: 6px;
+  color: #7b8495;
+}
+
+.discipline-search input {
+  width: 150px;
+  border: none;
+  outline: none;
+  font-size: 12px;
+}
+
+.discipline-controls select {
+  padding: 9px 10px;
+  border: 1px solid #dfe3eb;
+  border-radius: 6px;
+  background: white;
+  color: #475467;
+  font-size: 12px;
+  outline: none;
+}
+
+.discipline-table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.discipline-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.discipline-table th {
+  padding: 14px 16px;
+  background: #f8f9fc;
+  border-top: 1px solid #edf0f5;
+  border-bottom: 1px solid #edf0f5;
+  color: #667085;
+  font-size: 11px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.discipline-table td {
+  padding: 14px 16px;
+  border-bottom: 1px solid #f0f1f4;
+  color: #667085;
+  font-size: 12px;
+  white-space: nowrap;
+}
+
+.discipline-learner strong {
+  display: block;
+  color: #172033;
+  font-size: 12px;
+  margin-bottom: 4px;
+}
+
+.discipline-learner span {
+  color: #98a0ae;
+  font-size: 10px;
+}
+
+.discipline-severity,
+.discipline-status {
+  display: inline-block;
+  padding: 5px 9px;
+  border-radius: 20px;
+  font-size: 10px;
+  font-weight: 600;
+}
+
+.discipline-severity.low {
+  background: #e8f8ef;
+  color: #16834f;
+}
+
+.discipline-severity.medium {
+  background: #fff5e5;
+  color: #b87516;
+}
+
+.discipline-severity.high {
+  background: #fff0f0;
+  color: #d13c3c;
+}
+
+.discipline-status.pending {
+  background: #fff5e5;
+  color: #b87516;
+}
+
+.discipline-status.under-review {
+  background: #edf3ff;
+  color: #2458c6;
+}
+
+.discipline-status.resolved {
+  background: #e8f8ef;
+  color: #16834f;
+}
+
+.view-incident-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: transparent;
+  border: none;
+  color: #667085;
+  cursor: pointer;
+}
+
+.view-incident-btn:hover {
+  color: #2458c6;
+}
+
+.discipline-empty {
+  text-align: center;
+  padding: 35px !important;
+}
+
+.discipline-register-footer {
+  padding: 15px 20px;
+  color: #7b8495;
+  font-size: 12px;
+}
+
+/* DISCIPLINE MODALS */
+
+.discipline-modal-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  background: rgba(15, 23, 42, 0.5);
+}
+
+.discipline-modal {
+  width: 100%;
+  max-width: 650px;
+  max-height: 90vh;
+  overflow-y: auto;
+  padding: 25px;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 15px 45px rgba(0, 0, 0, 0.15);
+}
+
+.discipline-modal-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  margin-bottom: 24px;
+}
+
+.discipline-modal-header h2 {
+  color: #172033;
+  font-size: 19px;
+  margin-bottom: 6px;
+}
+
+.discipline-modal-header p {
+  color: #7b8495;
+  font-size: 12px;
+}
+
+.close-discipline-modal {
+  background: transparent;
+  border: none;
+  color: #667085;
+  cursor: pointer;
+}
+
+.discipline-form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 17px;
+}
+
+.discipline-form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.discipline-form-group.full-width {
+  grid-column: 1 / -1;
+}
+
+.discipline-form-group label {
+  color: #475467;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.discipline-form-group input,
+.discipline-form-group select,
+.discipline-form-group textarea {
+  width: 100%;
+  padding: 11px;
+  border: 1px solid #dfe3eb;
+  border-radius: 6px;
+  outline: none;
+  color: #344054;
+  font-size: 12px;
+  font-family: inherit;
+  background: white;
+}
+
+.discipline-form-group input:focus,
+.discipline-form-group select:focus,
+.discipline-form-group textarea:focus {
+  border-color: #2458c6;
+}
+
+.discipline-form-group textarea {
+  resize: vertical;
+}
+
+.discipline-modal-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  margin-top: 25px;
+}
+
+.cancel-discipline-btn,
+.save-incident-btn {
+  padding: 10px 17px;
+  border-radius: 6px;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.cancel-discipline-btn {
+  background: white;
+  border: 1px solid #dfe3eb;
+  color: #475467;
+}
+
+.save-incident-btn {
+  background: #2458c6;
+  border: 1px solid #2458c6;
+  color: white;
+}
+
+/* INCIDENT DETAILS */
+
+.incident-details {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.incident-details > div {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.incident-details span,
+.incident-status-control label {
+  color: #7b8495;
+  font-size: 11px;
+}
+
+.incident-details strong {
+  color: #172033;
+  font-size: 13px;
+}
+
+.incident-details .incident-description,
+.incident-details .incident-status-control {
+  grid-column: 1 / -1;
+}
+
+.incident-description p {
+  color: #475467;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.incident-status-control select {
+  margin-top: 8px;
+  padding: 10px;
+  border: 1px solid #dfe3eb;
+  border-radius: 6px;
+  background: white;
+  color: #344054;
+}
+
+@media (max-width: 1050px) {
+  .discipline-stats {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .discipline-register-header {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}
+
+@media (max-width: 650px) {
+  .discipline-page {
+    padding: 18px;
+  }
+
+  .discipline-header {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .discipline-stats {
+    grid-template-columns: 1fr;
+  }
+
+  .discipline-controls {
+    width: 100%;
+  }
+
+  .discipline-search {
+    width: 100%;
+  }
+
+  .discipline-search input {
+    width: 100%;
+    flex: 1;
+  }
+
+  .discipline-form-grid,
+  .incident-details {
+    grid-template-columns: 1fr;
+  }
+
+  .incident-details .incident-description,
+  .incident-details .incident-status-control {
+    grid-column: auto;
+  }
+}
