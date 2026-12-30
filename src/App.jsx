@@ -8,6 +8,7 @@ import Learners from "./pages/Learners";
 import LearnerProfile from "./pages/LearnersProfile";
 import Classes from "./pages/Classes";
 import ClassDetails from "./pages/ClassDetails";
+import Academics from "./pages/Academics";
 
 function AppLayout() {
   return (
@@ -23,6 +24,7 @@ function AppLayout() {
           <Route path="/learners/:id" element={<LearnerProfile />} />
           <Route path="/classes" element={<Classes />} />
           <Route path="/classes/:classId" element={<ClassDetails />} />
+          <Route path="/academics" element={<Academics />} />
         </Routes>
       </main>
     </div>
